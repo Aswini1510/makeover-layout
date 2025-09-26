@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Makeover Artistry Website - Layout</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Oswald:wght@200..700&family=Playwrite+AU+QLD:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">    
+        <link rel="stylesheet" type="text/css" href="makeup.css">
+        <style>
+            .signup{text-align: center;background-color: #f2eaf0;}
+            .signup h1{font-size: 42px;}  
+            .signup p{font-size: 30px;color: black;}
+            .signup a{text-decoration: underline;}
+            .sign-form{font-size: 24px;}
+           .log-btn{padding: 20px 80px;font-size: 1.5em;background-color: rgb(117, 117, 243);color: white;border-radius: 8px;border: none;}
+            input[type="checkbox"] {margin: 10px;color: transparent;transform: scale(3); }
+             
+             
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <img src="image/bueaty_lg2-removebg-preview.png" alt="logo" height="130">
+            <nav>
+                <ul>
+                    <li>
+                        <a href="home.html">Home</a>
+                        <a href="services.html">Services</a>
+                        <a href="portfolio.html">Portfolio</a>
+                        <a href="about.html">About Us</a>
+                        <a href="contact.html">Contact</a>
+                    </li>
+                    <div class="search-box">
+                <input type="text" placeholder="Search"  >
+                <img src="https://cdn-icons-png.flaticon.com/512/622/622669.png" alt="search"></div>
+                <div class="icon"><i style="font-size:32px;cursor: pointer;" class="fa" onclick="document.location='signup.html'">&#xf007;</i>    </div> 
+            </ul>   
+            </div>
+            </nav>   
+        </div>
+      
+        <main>
+            <div class="signup">
+             <h1>Sign Up</h1>
+            <p >Already A Member? <a href="login.html">Log In</a></p>
+            <form class="sign-form">
+                <label for="email">Email</label><br><br><br>
+               <div style="border-bottom: 2px solid black; width: 20%;margin-left: 650px;"></div><br><br><br>
+                <label for="email">Password</label><br><br><br>
+                <div style="border-bottom: 2px solid black; width: 20%;margin-left: 650px;"></div><br><br>
+                <fieldset style="width: 20%;background-color: rgb(237, 233, 233);padding: 20px 30px;margin-left: 620px;">
+                 <input type="checkbox">
+                <label for="robo">I'm not a robot</label><br>
+                </fieldset><br>
+                <button type="submit" class="log-btn">Sign Up</button><br><br>
+             </form>
+             <p>---------------------------- or login with -------------------------</p>
+            <a href="#" class="fa fa-google" style="text-decoration: none;font-size: 32px;color: rgb(117, 117, 243);"></a><a href="#" class="fa fa-facebook" style="text-decoration: none;font-size: 32px;color: rgb(117, 117, 243)"></a><br><br>
+        </main>
+
+        <footer class="footer">
+        <div class="footer-grid">
+        <div class="footer-section">
+            <h2>Quick Links</h2>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+        </div>
+        <div class="footer-section">
+            <h2>Services</h2>
+            <li><a href="#">Mission</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Industries</a></li>
+        </div>
+        <div class="footer-section">
+            <h2>Other Links</h2>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cancellation and Refund</a></li>
+            <li><a href="#">Terms of Service</a></li>
+        </div>
+        <div class="footer-section">
+            <h2>Contact Info</h2>
+            <p><i style='font-size:36px;color: white;' class='fa'>&#xf041;</i> : 8-2-686/DR/9, Banjara Hills, Hyderabad, Telengana-500034.</p>
+            <p><i class='fa fa-phone' style='font-size:24px'></i> : +91-869-011-0011</p>
+            <p> <i class='fa fa-envelope' style='font-size:24px'></i> : bookingmyna@gmail.com</p>
+        </div></div><hr>
+         <p style="text-align: center;font-size: 20px;color: white;"> © 2008-2025 Makeover Booking Service. All rights reserved.
+         <a href="#" class="fa fa-instagram"></a>
+         <a href="#" class="fa fa-twitter"></a>
+         <a href="#" class="fa fa-facebook"></a></p>
+       </footer>
+    </body>
+</html>

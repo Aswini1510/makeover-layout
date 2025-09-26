@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Makeover Artistry Website - Layout</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Oswald:wght@200..700&family=Playwrite+AU+QLD:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">    
+        <link rel="stylesheet" type="text/css" href="makeup.css">
+        <style>
+            * {
+  box-sizing: border-box;
+}
+            .service{text-align: center;}
+            h1{font-size: 36px;}
+            .card-container{display: flex;flex-wrap: wrap;gap: 20px;justify-content: space-evenly;margin: 20px;}
+            .card{background-color:#ffffff;border-radius: 10px;box-shadow: 0 4px 8px rgba(0,0,0,0.5);width: 500px;height: 65vh;background-color: rgb(252, 248, 241);max-width: 500px;}
+            .card p{font-size: 24px;margin-bottom: 0;text-align: center;color: black;margin: 20px;font-weight: 400;}
+            .card img{border-radius: 10px;}
+            button{ padding: 20px 60px;background-color: #583150;color: #ffffff;font-size: 24px;width: 50%;border-radius: 6px;}
+@media screen and (max-width: 800px) {
+  .card {
+    flex: 1 1 calc(50% - 20px);
+    max-width: 50%;height: auto;
+  }
+}
+@media screen and (max-width: 600px) {
+  .card{
+    flex: 1 1 calc(100% - 20px);
+    max-width: 100%;height: auto;
+  }
+}
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <img src="image/bueaty_lg2-removebg-preview.png" alt="logo" height="130">
+            <nav>
+                <ul>
+                    <li>
+                        <a href="home.html">Home</a>
+                        <a href="services.html">Services</a>
+                        <a href="portfolio.html">Portfolio</a>
+                        <a href="about.html">About Us</a>
+                        <a href="contact.html">Contact</a>
+                    </li>
+                    <div class="search-box">
+                <input type="text" placeholder="Search"  >
+                <img src="https://cdn-icons-png.flaticon.com/512/622/622669.png" alt="search"></div>
+                <div class="icon"><i style="font-size:32px;cursor: pointer;" class="fa" onclick="document.location='signup.html'">&#xf007;</i>    </div> 
+            </ul>   
+            </div>
+            </nav>   
+        </div>
+
+        <div class="service">
+            <h1>SERVICES</h1>
+            <div class="card-container" >
+            <div class="card">
+            <img src="image/bride new.jpg" alt="service 1" width="500" height="300">
+            <h2>Bridal Makeup</h2>
+            <p>An Exceptional Bridal Makeup, Hairdressing, Outfit And Jewellery Make You Look Dazzling On Life's Unforgettable Day At The Wedding.</p>
+            <button onclick="document.location='book.html'">Book Now</button>
+        </div>
+        <div class="card">
+            <img src="image/party n.jpg" alt="service 2" width="500" height="300">
+            <h2>Party Makeup</h2>
+            <p>Parties Play An Significant Role In Every Woman Life. Females Are Over The Moon And Pen Down Plans To Get Ready Ideally.</p>
+            <button onclick="document.location='book.html'">Book Now</button>
+        </div>
+        <div class="card">
+            <img src="image/saree drap.jpg" alt="service 3" width="500" height="300">
+            <h2>Saree Drapping</h2>
+            <p>The Ethnic And Most Prevalent Traditional Wear For Any Indian Woman Is The Saree. Every Indian Woman Loves To Drape A Saree.</p>
+            <button onclick="document.location='book.html'">Book Now</button>
+        </div>
+        <div class="card">
+            <img src="image/hair brid.jpg" alt="service 5" width="500" height="300">
+            <h2>Hairstyling</h2>
+            <p>Holding Hand With A Professional Hairstylist Is Essential, Whether It's A Wedding, Party, Or Updating Looks. A Hairstylist Helps You.</p>
+            <button onclick="document.location='book.html'">Book Now</button>
+        </div>
+        <div class="card">
+            <img src="image/bridel3.jpeg" alt="service 4" width="500" height="300">
+            <h2>Bridal Makeup Family Package</h2>
+            <p>A Wedding Is A Extraordinary Occasion And The Most Awaited Day For Any Individual In Life. Weddings Indeed Trigger.</p>
+            <button onclick="document.location='book.html'">Book Now</button>
+        </div>
+        <div class="card">
+            <img src="image/party n2.jpg" alt="service 6" width="500" height="300">
+            <h2>Party Makeup Bulk Package</h2>
+            <p>Makeup Adds Beauty To Life And Is An Indispensable Part Of Woman's Life. Woman Have Been More Consious About.</p>
+            <button onclick="document.location='book.html'">Book Now</button>
+        </div>
+    </div>
+        </div>
+
+        <footer class="footer">
+        <div class="footer-grid">
+        <div class="footer-section">
+            <h2>Quick Links</h2>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+        </div>
+        <div class="footer-section">
+            <h2>Services</h2>
+            <li><a href="#">Mission</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Industries</a></li>
+        </div>
+        <div class="footer-section">
+            <h2>Other Links</h2>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cancellation and Refund</a></li>
+            <li><a href="#">Terms of Service</a></li>
+        </div>
+        <div class="footer-section">
+            <h2>Contact Info</h2>
+            <p><i style='font-size:36px;color: white;' class='fa'>&#xf041;</i> : 8-2-686/DR/9, Banjara Hills, Hyderabad, Telengana-500034.</p>
+            <p><i class='fa fa-phone' style='font-size:24px'></i> : +91-869-011-0011</p>
+            <p> <i class='fa fa-envelope' style='font-size:24px'></i> : bookingmyna@gmail.com</p>
+        </div></div><hr>
+         <p style="text-align: center;font-size: 20px;color: white;"> © 2008-2025 Makeover Booking Service. All rights reserved.
+         <a href="#" class="fa fa-instagram"></a>
+         <a href="#" class="fa fa-twitter"></a>
+         <a href="#" class="fa fa-facebook"></a></p>
+       </footer>
+    </body>
+</html>
